@@ -40,7 +40,7 @@ module.exports = grammar({
 
     date: $ => token(/\d{4}-\d{2}-\d{2}/),
     time: $ => token(/\d{2}:\d{2}/),
-    title_word: $ => token(/[a-zA-Z][a-zA-Z0-9_-]+/),
+    title_word: $ => token(/[^ \t\n@+#:]+/),
     location: $ => token(seq('@', /[a-zA-Z0-9_-]+/)),
     tag: $ => token(seq('+', /[a-zA-Z0-9_-]+/)),
     rrule: $ => token(seq('rrule:', /[A-Z=;_-]+/)),
