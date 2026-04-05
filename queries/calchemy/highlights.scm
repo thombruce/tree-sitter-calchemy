@@ -1,5 +1,8 @@
 ; Calchemy syntax highlighting
 
+; Completed line - entire line dimmed as comment
+(completed_line) @comment
+
 ; Date - keyword/cyan
 (date) @keyword
 

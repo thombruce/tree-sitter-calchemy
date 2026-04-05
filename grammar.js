@@ -5,11 +5,15 @@ module.exports = grammar({
     document: $ => repeat($._event_line),
 
     _event_line: $ => choice(
+      $.completed_line,
       $.event,
       $.empty_line,
     ),
 
     empty_line: $ => /\n/,
+
+    // Completed line: x followed by rest of line (treated as a single comment unit)
+    completed_line: $ => seq('x', /.*/),
 
     // Event patterns - more specific patterns first
     event: $ => choice(
