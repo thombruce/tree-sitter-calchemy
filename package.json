@@ -1,0 +1,20 @@
+{
+  "name": "tree-sitter-calchemy",
+  "version": "0.1.0",
+  "description": "Tree-sitter grammar for Calchemy calendar format",
+  "main": "src/parser.c",
+  "scripts": {
+    "build": "tree-sitter generate",
+    "test": "tree-sitter test",
+    "parse": "tree-sitter parse"
+  },
+  "keywords": ["tree-sitter", "parser", "calchemy", "calendar"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "tree-sitter-cli": "^0.24.0"
+  },
+  "tree-sitter": {
+    "grammars": {}
+  }
+}

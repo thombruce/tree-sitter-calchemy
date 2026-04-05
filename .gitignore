@@ -1,0 +1,8 @@
+node_modules/
+package-lock.json
+parser.so
+src/parser.c
+src/parser.so
+src/node-types.json
+src/grammar.json
+src/tree_sitter/
